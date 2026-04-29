@@ -1,0 +1,47 @@
+﻿
+> client-management-app@0.0.0 build
+> vite build
+
+[36mvite v4.5.14 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 136 modules transformed.
+[32mΓ£ô built in 3.66s[39m
+node.exe : [31mCould not 
+resolve "./MySelect.js" from "s
+rc/components/Document/CheckBox
+.jsx"[39m
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: ([31mCould   
+  not ...ckBox.jsx"[39m:Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+file: [36mD:/MainClient/client
+-potel/src/components/Document/
+CheckBox.jsx[39m
+[31merror during build:
+RollupError: Could not resolve 
+"./MySelect.js" from "src/compo
+nents/Document/CheckBox.jsx"
+    at error (file:///D:/MainCl
+ient/client-potel/node_modules/
+rollup/dist/es/shared/node-entr
+y.js:2287:30)
+    at ModuleLoader.handleInval
+idResolvedId (file:///D:/MainCl
+ient/client-potel/node_modules/
+rollup/dist/es/shared/node-entr
+y.js:24860:24)
+    at file:///D:/MainClient/cl
+ient-potel/node_modules/rollup/
+dist/es/shared/node-entry.js:24
+822:26[39m
